@@ -1,0 +1,44 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+build/
+out/
+
+# Eclipse / STS
+.metadata/
+.recommenders/
+External Tool Builders/
+
+# VS Code
+.vscode/
+
+# Cursor (do not commit editor metadata)
+.cursor/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and local config
+*.log
+*.war
+!src/main/webapp/WEB-INF/
+.env
+db.local.properties
+
+# Compiled classes outside Maven layout
+*.class
